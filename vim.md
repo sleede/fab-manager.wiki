@@ -9,6 +9,19 @@ vim AnsiEsc.vba.gz
 ``` 
 Editez normalement votre fichier de log avec `vim app-stdout.log`  
 Dans _vim_ pour activez/désactivez la conversion, utiliser la commande `:AnsiEsc`  
+A la fin, vous devez avoir une arborescence du style :  
+```
+.vim
+├── AnsiEsc.vba
+├── autoload
+│   └── AnsiEsc.vim
+├── doc
+│   ├── AnsiEsc.txt
+│   └── tags
+└── plugin
+    ├── AnsiEscPlugin.vim
+    └── cecutil.vim
+```
 
 manuel complet de ce plug-in **vim** sur : http://www.drchip.org/astronaut/vim/doc/AnsiEsc.txt.html  
 **Note:** nécessite vim version 7.2. La version 7.3 est conseillée
