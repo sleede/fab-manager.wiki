@@ -1,4 +1,4 @@
-Welcome to the fab-manager wiki!
+Please go to the forum :-) 
 
-Tuto
-* comment faire apparaitre correctement les logs dans [[vim]]
+https://forum.fab-manager.com/
+
